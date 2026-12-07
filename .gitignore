@@ -16,6 +16,7 @@ yarn-error.log*
 # SECURITY
 .env
 backend/config/database.php
+backend/config/ca.pem
 backend/connection.php
 frontend/src/config.js
 

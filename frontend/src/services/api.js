@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_URL = 'YOUR_BACKEND_URL_HERE'; 
+const API_URL = 'API'; 
 
 const api = axios.create({
   baseURL: API_URL,
